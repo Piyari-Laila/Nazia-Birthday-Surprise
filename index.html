@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="site-shell">
+
+  <!-- PAGE 1: PASSWORD -->
+  <section class="page active p-password" id="p1">
+    <div class="lock-icon">💙🔐</div>
+    <p class="eyebrow">A LITTLE SECRET FOR YOU</p>
+    <h1>Only for Nazia Sami</h1>
+    <p class="subtitle">Kaisi ho, meri jan? aik chota sa surprise tumhara intezar kar raha hai...</p>
+    <div class="cat-reaction" id="passwordCat">🐱💗</div>
+
+    <div class="glass-card">
+      <div class="big-sticker">💗</div>
+      <h2>Enter the Secret Password</h2>
+      <input id="passwordInput" type="password" placeholder="Dear ! Guess tha password please" autocomplete="off">
+      <button class="primary-btn" id="unlockBtn">Unlock My Surprise ✨</button>
+      <p class="message" id="passwordMessage"></p>
+      <p class="tiny-note">Hint: A special date ❤️</p>
+    </div>
+
+    <p class="signature-small">Tumhara namoona · From: Mohsin Afridi</p>
+  </section>
+
+  <!-- PAGE 2: AGE REVEAL -->
+  <section class="page p-age" id="pAge">
+    <div class="fireworks-layer" id="fireworksLayer" aria-hidden="true"></div>
+    <div class="age-decoration">🎈 ✨ 🎀</div>
+    <p class="eyebrow">A SPECIAL MILESTONE</p>
+    <h1>YOU ARE NOW</h1>
+    <div class="age-number">25</div>
+    <div class="age-date-card">
+      <span>DATE OF BIRTH</span>
+      <strong>21 December 2001</strong>
+    </div>
+    <p class="age-caption">A New Chapter Begins ❤️</p>
+    <div class="age-decoration">🌹 💖 🌹</div>
+    <button class="primary-btn" data-next="p2">NEXT ✨</button>
+  </section>
+
+  <!-- PAGE 3: WELCOME -->
+  <section class="page p-welcome" id="p2">
+    <div class="big-sticker">🎂</div>
+    <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+    <h1>Happy Birthday</h1>
+    <h2>Nazia Sami ❤️</h2>
+    <p class="subtitle">Meri jan, aaj ka din special hai q ke aaj tumhara din hai!</p>
+    <div class="glass-card">
+      <p>Ready ho aik choti se birthday journey ke liye, meri jan?</p>
+      <button class="primary-btn" data-next="pMphil">Let's Begin 💖</button>
+    </div>
+  </section>
+
+  <!-- NEW PAGE: MPHIL CONGRATULATIONS -->
+  <section class="page p-mphil" id="pMphil">
+    <div class="fireworks-layer" id="mphilFireworksLayer" aria-hidden="true"></div>
+
+    <div class="mphil-decoration">🎓 ✨ 🏆</div>
+    <p class="eyebrow">A PROUD MOMENT · A BEAUTIFUL ACHIEVEMENT</p>
+
+    <div class="big-sticker">🎓💜</div>
+
+    <h1>Congratulations!</h1>
+    <h2>Drumroll for Nazia Sami ❤️</h2>
+
+    <div class="glass-card mphil-card">
+      <div class="mphil-award">🏅</div>
+
+      <p class="mphil-kicker">YOU DID IT!</p>
+
+      <h2>Successfully Completed MPhil!</h2>
+
+      <p>
+        Nazia, tumhari is achievement par bohot bohot mubarak ho!
+        ❤️
+      </p>
+
+      <p>
+        Tumhari mehnat, dedication aur sabr aaj aik khoobsurat
+        kamyabi ban kar saamne aaye hyn.
+      </p>
+
+      <p>
+        Ye sirf aik degree nahi, balkay tumhari hard work aur
+        determination ke nishani hai.
+      </p>
+
+      <p class="gold-text">
+        May Allah bless you with even more success,
+        happiness and beautiful opportunities. 🤲
+      </p>
+
+      <div class="mphil-congrats-line">
+        So proud of you, Nazia! 🎓💜
+      </div>
+    </div>
+
+    <p class="subtitle">
+      Birthday se pehle aik aur khushi ka surprise! 🥳
+    </p>
+
+    <button class="primary-btn" data-next="pLove">
+      Continue Your Surprise 💖
+    </button>
+  </section>
+
+  <!-- PAGE 4: DO YOU LOVE ME -->
+  <section class="page p-love" id="pLove">
+    <div class="sad-scene hidden" id="sadScene" aria-hidden="true">
+      <div class="sad-rain"></div>
+      <div class="sad-caption">Itna bhi bura jawab? 🥺</div>
+    </div>
+    <div class="big-sticker" id="loveSticker">🥺💗</div>
+    <div class="cat-reaction" id="loveCat">🐱</div>
+    <p class="eyebrow">AIK ZAROORI SAWAAL</p>
+    <h1>Do You Love Me?</h1>
+    <p class="subtitle">Sach sach batana, meri jan... 🥺❤️</p>
+    <div class="choice-buttons">
+      <button class="yes-btn" id="yesBtn">YES ❤️</button>
+      <button class="no-btn" id="noBtn">NO 😔</button>
+    </div>
+    <p class="message" id="loveMessage"></p>
+    <button class="primary-btn hidden" id="loveContinue">Continue ✨</button>
+  </section>
+
+  <!-- PAGE 5: READY -->
+  <section class="page p-ready" id="p3">
+    <div class="big-sticker">🎁✨</div>
+    <div class="cat-reaction">🐱🎀</div>
+    <p class="eyebrow">THE SURPRISE IS WAITING</p>
+    <h1>Are You Ready?</h1>
+    <p class="subtitle">Meri jan, abhi to bohot kuch baaki hyn. Sab kuch tumhare liye hai...</p>
+    <button class="primary-btn" data-next="p4">I'm Ready! 💝</button>
+  </section>
+
+  <!-- PAGE 6: GIFTS -->
+  <section class="page p-gifts" id="p4">
+    <p class="eyebrow">A COLLECTION OF LITTLE SURPRISES</p>
+    <h1>Your Birthday Gifts</h1>
+    <p class="subtitle">Meri jan, har gift mai aik choti se feeling chupi hai ❤️</p>
+
+    <div class="gift-grid">
+
+      <!-- NEW GIFT 01: MPHIL ACHIEVEMENT -->
+      <button class="gift-card mphil-gift-card" data-next="pMphilGift">
+        <span>🎓🏆</span>
+        <strong>01. MPhil Achievement Celebration</strong>
+        <small>A special celebration for your success</small>
+      </button>
+
+      <button class="gift-card" data-next="p5">
+        <span>🕯️</span>
+        <strong>02. Candle & Blow Surprise</strong>
+        <small>Make a birthday wish</small>
+      </button>
+
+      <button class="gift-card" data-next="p7">
+        <span>💌</span>
+        <strong>03. Love Letter</strong>
+        <small>Dil ke kuch batein</small>
+      </button>
+
+      <button class="gift-card" data-next="pReasons">
+        <span>🌷</span>
+        <strong>04. Reasons You Are Special</strong>
+        <small>Why you matter</small>
+      </button>
+
+      <button class="gift-card" data-next="pPromise">
+        <span>🤝</span>
+        <strong>05. My Special Promise</strong>
+        <small>A promise from my heart</small>
+      </button>
+
+      <button class="gift-card" data-next="pCakeCut">
+        <span>🎂</span>
+        <strong>06. Cake Cutting</strong>
+        <small>Let's celebrate</small>
+      </button>
+
+      <button class="gift-card" data-next="pWishes">
+        <span>🌠</span>
+        <strong>07. Birthday Wishes</strong>
+        <small>Khushiyon bhari duaein</small>
+      </button>
+
+      <button class="gift-card" data-next="pTimeCapsule">
+        <span>⏳</span>
+        <strong>08. Birthday Time Capsule</strong>
+        <small>A little note for the future</small>
+      </button>
+
+      <button class="gift-card" data-next="pForever">
+        <span>💙</span>
+        <strong>09. Forever Wishes</strong>
+        <small>One last little gift</small>
+      </button>
+
+    </div>
+
+    <button class="back-btn" data-next="p3">← Back</button>
+  </section>  <!-- NEW GIFT PAGE: MPHIL ACHIEVEMENT -->
+  <section class="page p-mphil-gift" id="pMphilGift">
+    <div class="fireworks-layer" id="mphilGiftFireworksLayer" aria-hidden="true"></div>
+
+    <div class="mphil-decoration">🎓 💜 🏆</div>
+    <p class="eyebrow">SPECIAL GIFT 01 · YOUR BIG ACHIEVEMENT</p>
+
+    <div class="big-sticker">🏆🎓</div>
+
+    <h1>You Did It, Nazia!</h1>
+    <h2>Your MPhil Achievement ❤️</h2>
+
+    <div class="glass-card mphil-card mphil-gift-content">
+      <div class="mphil-award">🎓</div>
+
+      <p class="mphil-kicker">A MOMENT WORTH CELEBRATING</p>
+
+      <h2>To My Brilliant Laila</h2>
+
+      <p>
+        Meri Laila, tumhari MPhil completion ke khushi
+        birthday se pehle celebrate karna zaroori tha! 💜
+      </p>
+
+      <p>
+        Tumne apni mehnat aur dedication se aik bohot
+        khoobsurat milestone achieve kiya hai.
+        I hope tumhein apni is kamyabi par bohot fakhar ho.
+      </p>
+
+      <p>
+        May this achievement be the beginning of many
+        more wonderful successes in your life.
+      </p>
+
+      <p class="gold-text">
+        Allah tumhein har qadam par kamyabi ata farmaye. 🤲
+      </p>
+
+      <div class="mphil-congrats-line">
+        Congratulations, MPhil Graduate! 🎓✨
+      </div>
+
+      <div class="mphil-signoff">
+        Always keep shining. 💜
+      </div>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 7: CANDLE -->
+  <section class="page p-candle" id="p5">
+    <div class="big-sticker">🕯️</div>
+    <p class="eyebrow">GIFT 02</p>
+    <h1>Make a Wish!</h1>
+    <p class="subtitle">Meri jan, apni aankhein band karo aur aik piyari se wish mango...</p>
+
+    <div class="glass-card">
+      <div class="candle-visual" id="candleVisual">
+        <span class="flame" id="candleFlame">🔥</span>
+        <span class="candle-body">🕯️</span>
+        <span class="smoke" id="candleSmoke">〰️</span>
+      </div>
+      <button class="primary-btn" id="blowBtn">Blow the Candle 🌬️</button>
+      <p class="message" id="candleMessage">Tumhari har acchi wish poori ho. 💫</p>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 8: LOVE LETTER -->
+  <section class="page p-letter" id="p7">
+    <p class="eyebrow">GIFT 03 · FROM MY HEART</p>
+    <div class="big-sticker">💌</div>
+    <h1>A Letter for You</h1>
+    <p class="subtitle">Muhtarma!, ye kuch dil ke baatein hyn...</p>
+
+    <div class="letter-paper">
+      <div class="letter-text">
+        To My Dearest Laila,<br>
+        Nazia Sami ❤️<br><br>
+
+        Meri Jan,<br>
+        Happy Birthday meri jan. Tum sirf meri Laila nahi ho, tum meri best friend, meri khushi, mera sukoon, aur meri duniya ho.<br><br>
+
+        Jab se tum meri life me aayi ho, sab kuch behtar lagne laga hai. Tumhari smile meri har tension khatam kar deti hai. Tumhari awaaz sun ke dil ko sukoon milta hai. Aur tumhara piyaar mujhe duniya ka sab se lucky larka bana deta hai.<br><br>
+
+        I don't know what the future holds, but I know one thing for sure - I want you in every part of it. I want to celebrate har birthday tumhare saath, har mushkil me tumhara haath pakarna hai, aur har din tumhe hasana hai.<br><br>
+
+        Tum mere liye bohot special ho, Laila. Kabhi apne piyaar pe shak mat karna. Mera piyaar tumhare liye saccha hai, gehra hai, aur har din aur ziyada barhta ja raha hai.<br><br>
+
+        Is special din pe mai tum se sirf aik wada karna chahta hoon - I will always be here for you. Tumhe piyaar karne ke liye, tumhe protect karne ke liye, aur tumhe ye feel karwane ke liye ke tum kitni special ho.<br><br>
+
+        Happy Birthday, My Queen. Tum duniya ki saari khushiyan deserve karti ho, aur mai tumhe wo saari khushiyan dene ki poori koshish karonga.<br><br>
+
+        Forever Yours,<br>
+        Tumhara Namoona<br>
+        Mohsin Afridi
+      </div>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 9: REASONS -->
+  <section class="page p-reasons" id="pReasons">
+    <p class="eyebrow">GIFT 04</p>
+    <div class="big-sticker">🌷</div>
+    <h1>Why You Are Special</h1>
+    <p class="subtitle">Meri jan, kuch baatein jo tumhe tum banati hain...</p>
+
+    <div class="reason-list">
+      <div class="reason-item">💗 Tumhari smile har din ko khoobsurat bana deti hai.</div>
+      <div class="reason-item">✨ Tumhari baatein dil ko sukoon deti hain.</div>
+      <div class="reason-item">🌸 Tumhari kindness tumhe aur bhi special banati hai.</div>
+      <div class="reason-item">🦋 Tumhari apni aik alag he pehchaan hai.</div>
+      <div class="reason-item">💙 Tumhari khushi mere liye bohot important hai.</div>
+      <div class="reason-item">👀 Tumhari aankhon mai aik alag he sukoon hai. Unhein dekhta hoon toh khayalon mai kho jaata hoon. Unki gehraai aur masoomiyat har baar dil ko aik naya ehsaas deti hyn.</div>
+      <div class="reason-item">🌟 Tum jaisi ho, bohot special ho.</div>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 10: PROMISE -->
+  <section class="page p-promise" id="pPromise">
+    <p class="eyebrow">GIFT 05</p>
+    <div class="big-sticker">🤝💙</div>
+    <h1>My Special Promise</h1>
+    <p class="subtitle">Meri jan, ye waade dil se hyn...</p>
+
+    <div class="glass-card">
+      <p>✨ Mai wada karta hoon ke tumhari baat sunne ke hamesha koshish karunga.</p>
+      <p>🌷 Tumhari khushi aur izzat ka khayal rakhunga.</p>
+      <p>💙 Mushkil waqt mai tumhara saath dene ke koshish karunga.</p>
+      <p>🌟 Har din tumhe ye yaad dilane ke koshish karunga ke tum special ho.</p>
+      <p class="gold-text">A promise from my heart. ❤️</p>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 11: CAKE CUTTING -->
+  <section class="page p-cake" id="pCakeCut">
+    <p class="eyebrow">GIFT 06</p>
+    <div class="big-sticker">🎂</div>
+    <h1>Time to Cut the Cake!</h1>
+    <p class="subtitle">Meri jan, aaj ka cake sirf tumhare naam. ❤️</p>
+
+    <div class="glass-card cake-card">
+      <div class="cake-visual" id="cakeVisual" aria-label="A decorated pink and vanilla birthday cake">
+        <div class="cake-candles">
+          <span class="cake-candle candle-one"><i></i></span>
+          <span class="cake-candle candle-two"><i></i></span>
+          <span class="cake-candle candle-three"><i></i></span>
+        </div>
+
+        <div class="cake-top-surface">
+          <span class="cake-berry berry-one">🍓</span>
+          <span class="cake-berry berry-two">🍓</span>
+          <span class="cake-berry berry-three">🍓</span>
+          <span class="cake-top-heart">♥</span>
+          <span class="cake-top-dot dot-one"></span>
+          <span class="cake-top-dot dot-two"></span>
+          <span class="cake-top-dot dot-three"></span>
+        </div>
+
+        <div class="cake-upper-tier">
+          <span class="icing-drip drip-one"></span>
+          <span class="icing-drip drip-two"></span>
+          <span class="icing-drip drip-three"></span>
+          <span class="icing-drip drip-four"></span>
+          <span class="cake-decoration">✿　♥　✿</span>
+        </div>
+
+        <div class="cake-lower-tier">
+          <span class="lower-icing"></span>
+          <span class="cake-pearl pearl-one"></span>
+          <span class="cake-pearl pearl-two"></span>
+          <span class="cake-pearl pearl-three"></span>
+          <span class="cake-pearl pearl-four"></span>
+          <span class="cake-lower-message">HAPPY BIRTHDAY<br>NAZIA SAMI ❤️</span>
+        </div>
+
+        <div class="cake-cut-gap"></div>
+
+        <div class="cake-slice" id="cakeSlice">
+          <div class="slice-top"></div>
+          <div class="slice-cream"></div>
+          <div class="slice-sponge"></div>
+          <div class="slice-bottom"></div>
+          <div class="slice-icing"></div>
+          <span class="slice-berry">🍓</span>
+        </div>
+
+        <div class="cake-plate">
+          <span class="plate-highlight"></span>
+        </div>
+      </div>
+
+      <button class="primary-btn" id="cutCakeBtn">Cut the Cake 🎉</button>
+      <p class="message" id="cakeMessage">Happy Birthday, Nazia! 🎂</p>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 12: BIRTHDAY WISHES -->
+  <section class="page p-wishes" id="pWishes">
+    <p class="eyebrow">GIFT 07</p>
+    <div class="big-sticker">🌠</div>
+    <h1>Birthday Wishes</h1>
+    <p class="subtitle">Meri jan, dil se tumhare liye kuch duaein...</p>
+
+    <div class="glass-card">
+      <p>Allah tumhari zindagi ko khushiyon se bhar de. 🤲</p>
+      <p>Tumhare har acche khwab ko haqeeqat banaye. ✨</p>
+      <p>Tumhe sehat, sukoon aur kamyabi ata farmaye. 🌷</p>
+      <p>Har naya saal tumhare liye pehle se ziyada khoobsurat ho. 💗</p>
+      <p class="gold-text">Ameen. Happy Birthday! ❤️</p>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 13: TIME CAPSULE -->
+  <section class="page p-timecapsule" id="pTimeCapsule">
+    <p class="eyebrow">GIFT 08 · A NOTE FOR THE FUTURE</p>
+    <div class="big-sticker">⏳💌</div>
+    <h1>Birthday Time Capsule</h1>
+    <p class="subtitle">Meri jan, aaj ke ye choti se yaad future ke naam...</p>
+
+    <div class="glass-card time-capsule-card">
+      <div class="capsule-icon">🕰️</div>
+      <h2>A Little Message from Today</h2>
+      <p>Jab bhi tum ye birthday yaad karo, yaad rakhna ke tumhari khushi, tumhare dreams aur tumhari muskurahat bohot qeemti hyn.</p>
+      <p>Umeed hyn ke aane wala har saal tumhare liye naye experiences, khoobsurat yaadein aur bohot se khushiyan lekar aaye.</p>
+      <p class="gold-text">Aaj ke yaad, kal ke muskurahat. 💗</p>
+      <button class="primary-btn" id="openCapsuleBtn">Open Your Time Capsule ✨</button>
+      <p class="message hidden" id="capsuleMessage">Capsule opened! Is din ko hamesha yaad rakhna. 💙</p>
+    </div>
+
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 14: FOREVER WISHES -->
+  <section class="page p-forever" id="pForever">
+    <p class="eyebrow">GIFT 09 · ONE LAST WISH</p>
+    <div class="big-sticker">💙✨</div>
+    <h1>Forever Wishes</h1>
+    <p class="subtitle">Meri jan, meri taraf se aik aakhri piyari se wish...</p>
+
+    <div class="glass-card">
+      <p>May your days be filled with peace, smiles and beautiful moments.</p>
+      <p>Tumhari zindagi mai hamesha roshni, umeed aur khushiyan rahein.</p>
+      <p>May every new chapter bring you something wonderful. 🌷</p>
+      <p class="gold-text">You deserve all the happiness in the world. ❤️</p>
+    </div>
+
+    <button class="primary-btn" data-next="p8">Open Your Final Surprise 💝</button>
+    <button class="back-btn" data-next="p4">← All Gifts</button>
+  </section>
+
+  <!-- PAGE 15: FINAL -->
+  <section class="page p-final" id="p8">
+    <div class="big-sticker">💙</div>
+    <div class="final-sparkle">✦ ✧ ✦</div>
+    <p class="eyebrow">A LITTLE MESSAGE FOR YOU</p>
+    <h1>FOREVER TOGETHER 💙</h1>
+    <h2>My Laila ❤️ Mohsin Afridi</h2>
+
+    <div class="glass-card">
+      <p class="final-quote">Every step with you leads to my favorite place in the world.</p>
+      <p>Happy Birthday, my love. This is just the beginning.</p>
+      <div class="final-divider"></div>
+      <div class="final-signature">
+        Tumhara chanda 🌚<br>
+        Mohsin Afridi
+      </div>
+    </div>
+
+    <div class="final-footer">MADE WITH 💙 FOR NAZIA SAMI</div>
+  </section>
+
+  <!-- MUSIC PLAYER -->
+  <div class="music-dock">
+    <button class="music-toggle" id="musicToggle" type="button">♫ MUSIC</button>
+
+    <div class="music-panel" id="musicPanel">
+      <div class="music-panel-head">
+        <strong>Birthday Music 🎵</strong>
+        <button id="musicClose" type="button" aria-label="Close music player">×</button>
+      </div>
+
+      <p class="music-status" id="musicStatus">YouTube player load ho raha hai...</p>
+      <div id="ytPlayer"></div>
+      <button class="music-retry" id="musicRetry" type="button">↻ Retry / Reload Music</button>
+
+      <p class="music-hint">
+        Pehle YouTube player ka Play button dabakar music shuru karein.
+        Music chalne lage to × dabakar box band kar dein.
+        Music background mein chalta rahega aur har naye page ke saath song automatically change hota rahega. ❤️
+      </p>
+    </div>
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
